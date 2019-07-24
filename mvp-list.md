@@ -3,23 +3,23 @@ Eventnite is an Eventbrite clone that connects users with fun events, allowing t
 
 ### Hosting on Heroku 
 
-### New account creation, login, and guest/demo login 
+### New account creation, login, and guest (2 days)
 * Users can sign up, sign in, log out
 * Users can view events whether logged in or not
 * Users can't create/follow/like events without logging in
 
-### Events
+### Events (2 days)
 * Users can view events
 * Logged in users can create/edit their own events
 
-### Registration / Tickets
+### Registration / Tickets (1 day)
 * Users can register for events regardless of login status
 
-### Categories
+### Categories (2 days)
 * Users can view events grouped by categories
 * Users can assign categorical labels to their own events
 
-### Bookmark events
+### Bookmark events (2 days)
 * Users can like, follow, and/or add events to their collection
 
-### Production README
+### Production README (0.5 days)
