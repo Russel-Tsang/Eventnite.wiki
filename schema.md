@@ -38,3 +38,9 @@
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, indexed     |
 | event_id    | integer   | not null, indexed     |
+
+## category
+| column name | date type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null              |
