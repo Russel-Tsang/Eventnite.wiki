@@ -17,7 +17,7 @@
 | title       | string    | not null                       |
 | description | text      | not null                       |
 | location    | string    | not null                       |
-| category_id | integer   | not null, indexed, foreign key |
+| category    | string    | not null                       |
 | creator_id  | integer   | not null, indexed, foreign key |
 
 ## event likes
@@ -40,9 +40,3 @@
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, indexed     |
 | event_id    | integer   | not null, indexed     |
-
-## category
-| column name | date type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| name        | string    | not null              |
