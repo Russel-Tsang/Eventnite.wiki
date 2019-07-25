@@ -10,6 +10,16 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
+## addresses
+| column name | date type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| street      | string    | not null,             |
+| city        | string    | not null              |
+| state       | string    | not null              |
+| zip code    | integer   | not null              |
+| user_id     | integer   | not null, indexed     |
+
 ## events
 | column Name | data type | details                        |
 |-------------|-----------|--------------------------------|
