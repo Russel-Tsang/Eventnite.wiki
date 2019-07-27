@@ -15,8 +15,8 @@
 * PATCH /api/events/:id - edit an event
 * DELETE /api/events/:id - remove an event
 ### likes
-* POST /api/chirps/:event_id/likes - like an event
-* DELETE /api/chirps/:event_id/likes - unlike an event
+* POST /api/events/:event_id/likes - like an event
+* DELETE /api/events/:event_id/likes - unlike an event
 ### follows
-* POST /api/chirps/:event_id/likes - follow an event
-* DELETE /api/chirps/:event_id/likes - unfollow an event
+* POST /api/events/:event_id/likes - follow an event
+* DELETE /api/events/:event_id/likes - unfollow an event
