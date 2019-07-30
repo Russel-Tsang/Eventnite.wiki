@@ -9,8 +9,8 @@ Eventnite is an Eventbrite clone that connects users with fun events, allowing t
 * Users can't create/follow/like events without logging in
 
 ### Events (2 days)
-* Users can search for and view events
-* Logged in users can create/edit their own events
+* Logged in users can create/edit/delete their own events
+* Users can search for and view events (bonus)
 
 ### Registration / Tickets (1 day)
 * Users can register for events regardless of login status
