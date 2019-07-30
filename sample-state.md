@@ -72,6 +72,6 @@
     eventTitle: ["Event title cannot be blank"],
     eventDescription: ["Event description cannot be blank"],
   },
-  session: { currentUserId: 1 }
+  session: { currentUser: 1 }
 }
 </pre>
