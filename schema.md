@@ -11,7 +11,7 @@
 | updated_at      | datetime  | not null                  |
 
 ## addresses
-| column name | date type | details               |
+| column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | street      | string    | not null,             |
@@ -31,21 +31,21 @@
 | creator_id  | integer   | not null, indexed, foreign key |
 
 ## event likes
-| column name | date type | details               |
+| column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, indexed     |
 | event_id    | integer   | not null, indexed     |
 
 ## event follows 
-| column name | date type | details               |
+| column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, indexed     |
 | event_id    | integer   | not null, indexed     |
 
 ## event registrations
-| column name | date type | details               |
+| column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, indexed     |
