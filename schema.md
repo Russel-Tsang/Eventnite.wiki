@@ -56,4 +56,10 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | tag_name    | string    | not null              |
+
+## taggings
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| tag_id      | string    | not null              |
 | event_id    | integer   | not null              |
