@@ -61,5 +61,5 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| tag_id      | string    | not null              |
+| tag_id      | integer   | not null              |
 | event_id    | integer   | not null              |
