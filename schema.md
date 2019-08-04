@@ -14,7 +14,7 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| street      | string    | not null,             |
+| street      | integer   | not null,             |
 | city        | string    | not null              |
 | state       | string    | not null              |
 | zip code    | integer   | not null              |
